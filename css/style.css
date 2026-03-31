@@ -1,0 +1,147 @@
+*{
+  padding:0;
+  box-sizing: border-box;
+  margin:0;
+
+}
+
+header{
+  color:#FFFFFF;
+  font-family:"Playfair Display", serif ;
+  font-weight:bold;
+  text-align: center;
+  padding:20px 30px;
+  font-style: italic;
+  background: linear-gradient(to right,#EC4899, #A855F7, #6C63FF);
+}
+
+
+
+h1 span{
+  color:#F59E0B;
+}
+
+h1{
+  color:#FFFFFF;
+  letter-spacing: 1px;
+  font-size: 3rem;
+}
+
+body{
+  background: linear-gradient(to bottom right, #6C63FF, #A855F7,#EC4899);
+}
+
+main section{
+  padding: 30px;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  margin: 2rem auto;
+  font-family: 'Poppins', sans-serif;
+
+}
+
+
+.first{
+  align-items: center;
+  line-height: 1.6;
+  color:#943276;
+  padding:20px;
+  background: linear-gradient(to bottom,#ffffff,#f1f5f9);
+}
+
+.sec-title{
+  display: flex;
+  align-items: center;
+}
+
+.sec-title::before,
+.sec-title::after{
+  content:"";
+  flex:1;
+  margin:0 10px;
+  background:#ccc;
+  height:1px;
+}
+
+h2{
+  color:#06B6D4;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-weight: bold;
+  letter-spacing: 1px;
+  font-size: 2.5rem;
+  text-align: center;
+}
+
+.second{
+  background-color: #9e387f;
+  color:#FFFFFF;
+  margin: 40px auto;
+  line-height: 1.6;
+  padding:20px;
+}
+
+h3{
+  color:#F59E0B;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-weight: bold;
+  font-size: 2rem;
+  text-align: center;
+  margin:40px auto;
+
+}
+
+
+
+.third-title{
+  display:flex;
+  align-items:center;
+  justify-content: center;
+}
+
+.third-title::before,
+.third-title::after{
+  content:"";
+  flex:1;
+  height:1px;
+  background:#ccc;
+  margin:0 10px;
+}
+
+.third{
+background: linear-gradient(to right,#0f766e,#0ea5e9);
+
+}
+ .third ul{
+  margin: 40px auto;
+  line-height: 1.6;
+  padding:20px;
+  color:#FFFFFF;
+}
+
+section + p{
+  text-align: center;
+  margin-top: 40px;
+  color: white;
+  margin-bottom: 40px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.third ul li:nth-child(even)::marker{
+  color: rgb(201, 164, 42);
+}
+
+footer span{
+  font-style: italic;
+
+
+}
+
+footer{
+  text-align:center;
+  color: white;
+  margin-bottom: 40px;
+  font-family: 'Poppins', sans-serif;
+}
