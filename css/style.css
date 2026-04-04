@@ -50,18 +50,10 @@ main section{
   background: linear-gradient(to bottom,#ffffff,#f1f5f9);
 }
 
-.sec-title{
-  display: flex;
-  align-items: center;
-}
-
-.sec-title::before,
-.sec-title::after{
-  content:"";
-  flex:1;
-  margin:0 10px;
-  background:#ccc;
-  height:1px;
+.sec-title,
+.third-title {
+  text-align: center;
+  position: relative;
 }
 
 h2{
@@ -95,19 +87,18 @@ h3{
 
 
 
-.third-title{
-  display:flex;
-  align-items:center;
-  justify-content: center;
-}
 
+.sec-title::before,
+.sec-title::after,
 .third-title::before,
-.third-title::after{
-  content:"";
-  flex:1;
-  height:1px;
-  background:#ccc;
-  margin:0 10px;
+.third-title::after {
+  content: "";
+  display: inline-block;
+  width: 30%;
+  height: 1px;
+  background: #ccc;
+  vertical-align: middle;
+  margin: 0 10px;
 }
 
 .third{
